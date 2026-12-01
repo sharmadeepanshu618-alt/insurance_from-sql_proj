@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Insurance Form</title>
+</head>
+
+<body>
+
+    <h1>Insurance Data Entry Form</h1>
+
+    <form action="/submit" method="post">
+
+        <label>Age:</label>
+        <input type="number" name="age" required>
+        <br><br>
+
+        <label>Sex:</label>
+        <select name="sex" required>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+        <br><br>
+
+        <label>BMI:</label>
+        <input type="number" step="any" name="bmi" required>
+        <br><br>
+
+        <label>Children:</label>
+        <input type="number" name="children" required>
+        <br><br>
+
+        <label>Smoker:</label>
+        <select name="smoker" required>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+        </select>
+        <br><br>
+
+        <label>Region:</label>
+        <select name="region" required>
+            <option value="southwest">Southwest</option>
+            <option value="southeast">Southeast</option>
+            <option value="northwest">Northwest</option>
+            <option value="northeast">Northeast</option>
+        </select>
+        <br><br>
+
+    
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <h3>{{ message }}</h3>
+
+</body>
+</html>

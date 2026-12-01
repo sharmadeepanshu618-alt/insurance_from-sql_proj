@@ -1,0 +1,11 @@
+pandas 
+numpy
+scikit-learn
+pymysql
+sqlalchemy
+uvicorn
+python-multipart
+jinja2
+fastapi
+ipykernel
+pip

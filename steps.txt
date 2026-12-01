@@ -1,0 +1,168 @@
+step1:
+Project folder banao
+insurance_project/
+│
+├── main.py
+│
+└── templates/
+    └── index.html
+main.py → FastAPI aur SQL connection ka code.
+index.html → User ko dikhne wala form.
+
+Step 2. Terminal open karo
+pwd run kro isse pta lagega current working directory
+
+Step 3. Virtual environment create karo
+uv venv
+then activate ve
+
+step4.
+Required libraries install karo requirement.txt file bnake
+fastapi uvicorn sqlalchemy pymysql jinja2 python-multipart
+uv pip install --system-certs --link-mode=copy -r requirements.txt
+
+uv pip list
+
+Step 5. MySQL mein database create karo
+Abhi VS Code ko minimize karo aur MySQL Workbench open karo.
+5.1 Apne MySQL connection par double-click karo.
+
+5.2 New SQL Query tab open karo.
+
+5.3 Ye query paste karo:
+CREATE DATABASE ml_test;(same kaam step8.1 mai v bataya hai)
+
+Step 6. VS Code mein files aur folders create karo
+Files create karne ka tarika:
+1. Explorer mein project folder par right-click karo.
+2. New File select karo.
+3. Naam likho main.py.
+4. Project folder par right-click karo.
+5. New Folder select karo.
+6. Naam likho templates.
+7. templates par right-click karke New File select karo.
+8. Naam likho index.html.
+
+Step 7. Sabse pehle main.py mein SQL connection banao
+
+Step 8.   FastAPI application aur HTML connect karo(b.ipynb file se dekhna samjhne ke liye)
+step 8.1. mysql mai jake create databse (jisme table rakhoge or database ka jo naam hoga vahi code mai aaega)
+
+Step 9. MySQL database connection banao
+
+Step 10. Python class se SQL table create karo
+
+Step 11. SQL table automatically create karna
+
+Step 12. Browser mein HTML form display karna
+
+Step 13. Form submit hone par data receive karna
+
+Step 14. Received data ko SQL mein insert karna
+
+Step 15. Submit hone ke baad success message display karna
+
+Step 16. Ab index.html mein form create karo
+
+Step 17. Ab project run karo
+Ab tak humne saara code likh liya hai.
+
+VS Code mein dono files save karo:
+- main.py → Ctrl + S
+- index.html → Ctrl + S
+Ab terminal open karo.
+
+Command run karo:
+uv run uvicorn main:app --reload
+
+step 18. is command ke run ke baad url run krna or fir form detail bharkar
+         sql mai check krna 
+         'use database;'
+         'select * from 'database vali table;'
+
+
+
+
+
+Complete project sequence revision
+Project workflow
+1. VS Code folder create
+   
+   insurance_project
+2. Virtual environment
+   
+   uv venv
+3. Environment activate
+   
+   .venv\Scripts\activate
+4. Libraries install
+   
+   uv pip install fastapi uvicorn sqlalchemy pymysql jinja2 python-multipart
+5. MySQL database
+   
+   CREATE DATABASE ml_test;
+6. Files create
+   
+   main.py and templates/index.html
+7. Python backend code
+   
+   Connection, model, GET and POST routes.
+8. HTML frontend code
+   
+   Insurance form and Submit button.
+9. Server run
+   
+   uv run uvicorn main:app --reload
+10. SQL verification
+    
+    SELECT * FROM insurance_input;
+
+
+
+
+
+#ye jab krna hai jab envirmonet ko notbook se connect krna ho
+    Ab ye steps follow karo
+Step 1: VS Code terminal mein ye command run karo:
+uv run python -m ipykernel install --user --name insurance_sql_form --display-name "Python (insurance_sql_form)"
+
+
+Isse tumhara existing environment Jupyter kernel list mein register ho jayega.
+
+Step 2: Apni .ipynb file open karo.
+
+Step 3: Notebook ke top-right mein Select Kernel par click karo.
+
+Step 4: Select karo:
+Python (insurance_sql_form)
+4. Verify karo
+Notebook ke cell mein run karo:
+import sysprint(sys.executable)
+
+
+
+Output mein tumhare project ka path aana chahiye:
+...\insurance_from-sql_proj\.venv\Scripts\python.exe
+
+
+
+Ek important difference yaad rakhna:
+Command	Kaam
+uv venv	Environment create karta hai
+uv sync	Dependencies sync karta hai
+uv run	Project environment mein command run karta hai
+ipykernel install	Environment ko Notebook kernel banata hai
+
+Tumhara environment already bana hua hai. Humein sirf usko Notebook se connect karna hai.
+
+
+
+
+
+# Connection test karne ke liye
+Temporary main.py mein engine = create_engine(connection_url) ke neeche ye code add karo
+from sqlalchemy import text
+
+with engine.connect() as conn:
+    result = conn.execute(text("SELECT 1"))
+    print(result.fetchone())
