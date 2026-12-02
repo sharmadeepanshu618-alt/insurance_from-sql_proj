@@ -18,7 +18,7 @@ then activate ve
 
 step4.
 Required libraries install karo requirement.txt file bnake
-fastapi uvicorn sqlalchemy pymysql jinja2 python-multipart
+fastapi uvicorn sqlalchemy pymysql jinja2 python-multipart joblib
 uv pip install --system-certs --link-mode=copy -r requirements.txt
 
 uv pip list
@@ -43,7 +43,11 @@ Files create karne ka tarika:
 7. templates par right-click karke New File select karo.
 8. Naam likho index.html.
 
-Step 7. Sabse pehle main.py mein SQL connection banao
+step 6.1 new file bamaenge model_training.py or code likh ke terminal mai
+         python model_traning.py un krenge
+
+Step 7. Sabse pehle main.py mein SQL connection banao (model_taraining file banae ke baad main.py 
+update hui hai purana code or updated code mai diffrence ke liye b.ipynb file dekhna)
 
 Step 8.   FastAPI application aur HTML connect karo(b.ipynb file se dekhna samjhne ke liye)
 step 8.1. mysql mai jake create databse (jisme table rakhoge or database ka jo naam hoga vahi code mai aaega)
@@ -53,12 +57,21 @@ Step 9. MySQL database connection banao
 Step 10. Python class se SQL table create karo
 
 Step 11. SQL table automatically create karna
+step 11.1  STEP 7: Load ML Model
 
 Step 12. Browser mein HTML form display karna
 
 Step 13. Form submit hone par data receive karna
 
 Step 14. Received data ko SQL mein insert karna
+step 14.1 STEP 9.1: Save User Input
+          STEP 9.2: Generate Input ID
+          STEP 9.3: Convert Input into DataFrame
+          STEP 9.4: Send Input to ML Model
+          STEP 9.5: Save Prediction in Second Table
+          STEP 9.6: Commit Both Records
+          STEP 9.7: Return Existing HTML Page
+
 
 Step 15. Submit hone ke baad success message display karna
 
