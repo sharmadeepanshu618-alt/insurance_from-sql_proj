@@ -40,7 +40,7 @@ connection_url = URL.create(
 
     username="root",
 
-    password="YOUR_MYSQL_PASSWORD",
+    password="Deepanshu@2802",
 
     host="127.0.0.1",
 
